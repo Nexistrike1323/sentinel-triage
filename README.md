@@ -27,6 +27,9 @@ Security logs and untrusted artifacts often contain embedded adversarial payload
 
 ## Project Structure
 
+![Project Structure Diagram](assets/diagram.svg)
+
+
 ```text
 sentinel-triage/
 ├── assets/
@@ -77,3 +80,4 @@ pytest
 Author
 
 Independently designed, developed, and maintained by Neeraj (@nexistrike).
+
