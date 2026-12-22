@@ -1,6 +1,7 @@
 # SentinelTriage: Secure, Evaluated Multi-Agent Incident Triage System
 
-📄 **[View Full Project Report, Architecture & Live Console Screenshots (PDF)](SentinelTriage-README.pdf)**
+📄 **[View Full Project Report, Architecture & Live Console Screenshots (PDF)](docs/SentinelTriage-README.pdf)**
+
 
 An industry-grade AI/GenAI engineering pipeline that automates root-cause incident triage across noisy telemetry logs and Markdown runbooks while enforcing **Zero-Trust agent sandboxing**, **indirect prompt-injection defense**, **two-stage hybrid reranked RAG**, **LlamaIndex event-driven workflows**, and **PyTorch QLoRA fine-tuning**.
 
