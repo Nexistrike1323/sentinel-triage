@@ -1,5 +1,4 @@
-﻿@'
-# SentinelTriage: Secure, Evaluated Multi-Agent Incident Triage System
+﻿# SentinelTriage: Secure, Evaluated Multi-Agent Incident Triage System
 
 An industry-grade AI/GenAI engineering pipeline that automates root-cause incident triage across noisy telemetry logs and Markdown runbooks while enforcing **Zero-Trust agent sandboxing**, **indirect prompt-injection defense**, **two-stage hybrid reranked RAG**, **LlamaIndex event-driven workflows**, and **PyTorch QLoRA fine-tuning**.
 
@@ -86,7 +85,6 @@ python -m src.finetuning.preprocess
 # 4. Run automated evaluation and red-team security suite (15/15 passing)
 pytest tests/ -v
 
-'@ | Out-File -FilePath README.md -Encoding utf8
 
 *(Note: If you also want to paste it directly into GitHub's web editor instead of PowerShell, copy everything between `@'` and `'@` above.)*
 
